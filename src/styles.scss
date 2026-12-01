@@ -74,7 +74,7 @@
   --bg-size: auto 300%;
 
   @media (max-width: 900px) {
-    --bg-size: auto 1800px;
+    --bg-size: auto 1200px;
   }
 }
 
@@ -82,12 +82,6 @@
   margin: 0;
   box-sizing: border-box;
   scroll-behavior: smooth;
-}
-
-html,
-body {
-  height: 100%;
-  overflow-x: clip;
 }
 
 body {
